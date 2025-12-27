@@ -1,0 +1,17 @@
+{
+  "name": "@repro/proxy",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.19.0",
+    "@cloudflare/workers-types": "^4.20241231.0",
+    "typescript": "^5.7.2",
+    "vite": "^7.3.0",
+    "wrangler": "^4.56.0"
+  }
+}

@@ -1,0 +1,7 @@
+name = "repro-backend2"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat_v2"]
+main = "@react-router/cloudflare/server"
+
+[vars]
+NODE_ENV = "development"

@@ -1,0 +1,11 @@
+name = "repro-proxy"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+
+[[services]]
+binding = "BACKEND"
+service = "repro-backend"
+
+[[services]]
+binding = "BACKEND2"
+service = "repro-backend2"
